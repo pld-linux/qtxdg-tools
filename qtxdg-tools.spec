@@ -6,12 +6,12 @@
 Summary:	User tools for libqtxdg
 Summary(pl.UTF-8):	Narzędzia użytkownika dla libqtxdg
 Name:		qtxdg-tools
-Version:	4.3.0
+Version:	4.4.0
 Release:	1
 License:	LGPL-2.0-or-later
 URL:		https://lxqt-project.org/
 Source0:	https://github.com/lxqt/qtxdg-tools/archive/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	5702b841085ec4317c9ad988ea498cec
+# Source0-md5:	bf19832cc21f89eca43bcac8e64c536f
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6DBus-devel >= %{qtver}
 BuildRequires:	Qt6Gui-devel >= %{qtver}
@@ -19,8 +19,8 @@ BuildRequires:	Qt6Widgets-devel >= %{qtver}
 BuildRequires:	Vulkan-Loader-devel
 BuildRequires:	cmake >= 3.18.0
 BuildRequires:	libglvnd-libGL-devel
-BuildRequires:	libqtxdg-devel >= 4.3.0
-BuildRequires:	lxqt-build-tools >= 2.3.0
+BuildRequires:	libqtxdg-devel >= 4.4.0
+BuildRequires:	lxqt-build-tools >= 2.4.0
 
 %description
 User tools for libqtxdg.
